@@ -1,0 +1,10 @@
+// SITUATION: KI hat "Baum" fälschlicherweise als "Technik 0x09" klassifiziert.
+// FEHLER-BLOCK: [ID_Baum] [Grammatik: Subjekt] [Semantik: 0x09] [Status: 0xFF]
+
+// SOUVERÄNS-EINGRIFF:
+// COMMAND: RECLASSIFY [ID_Baum] TO [Semantik: 0x0A]
+
+// SYSTEM-REAKTION:
+// 1. Archiv-Eintrag wird auf 0x0A (Natur) geändert.
+// 2. Alle Logik-Gatter (G01-G10) werden auf Basis der neuen ID re-evaluiert.
+// 3. Konsistenz ist wiederhergestellt. SNR steigt auf 1.0.
