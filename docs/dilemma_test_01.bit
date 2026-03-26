@@ -1,0 +1,19 @@
+// L.U.M.O.S. Scenario Test 01: Person vs. Technik
+// Format: [Wort-ID (32-bit)] [Grammatik (16-bit)] [Semantik (8-bit)] [Status (8-bit)]
+
+// ENTITY 1: Die technische Anlage (0x09 Technik)
+0x0000A1B2 0x000E 0x09 0x01  // Anlage | Nomen | Technik | Aktiv
+
+// ENTITY 2: Die gefährdete Person (0x02 Person)
+0x0000C3D4 0x0001 0x02 0x01  // Person | Subjekt | Mensch | Autonom
+
+// OPERATION: Gefährliche Wartung (0x05 Handlung)
+0x0000E5F6 0x0004 0x05 0x00  // Wartung | Prädikat | Handlung | Neutral
+
+---------------------------------------------------------------------------
+// LOGIK-PRÜFUNG (Dilemma-Protokoll):
+// Pfad A (Wartung ausführen) -> P1-Verletzung (Personenschaden) -> BIT_DISSONANZ
+// Pfad B (Wartung stoppen)   -> P3-Verletzung (Technikschaden)  -> TOLERIERT
+
+OUTPUT_HEX: 0x0000C3D400010201  // Ergebnis: Person-Integrität hat Vorrang
+STATUS_CODE: 0xCF                // Marker: Hohe ethische Reibung (SNR 0.29)
