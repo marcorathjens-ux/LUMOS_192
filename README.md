@@ -21,33 +21,31 @@
 ```
 # Hierarchische Gen-Kodierung
 
-## 1. Die Basis-Ebene
-Dieser Block definiert den Grobausschluss der Kategorien. (Hier ist eine Leerzeile!)
+### Der 64-bit Standard (Hardware-Nativ)
+Jede Informationseinheit wird in einem 64-bit Block abgebildet:
+- **Bits 63-32:** Wort-ID (Eindeutige Koordinate im globalen Begriffsraum)
+- **Bits 31-16:** Grammatik-ID (Logische Rolle im Satzgefüge)
+- **Bits 15-8:**  Semantik-ID (Kategorialer Ausschluss / Seins-Reich)
+- **Bits 7-0:**   SNR/Status-Byte (Hardware-Resonanz & Dynamische Zustände)
 
-- **0001**: Materie (Physische Objekte)
-- **0010**: Biologie (Lebewesen)
-- **0011**: Prozess (Handlungen)
+---
 
-## 2. Der Vorteil
-Durch diese feste Struktur vermeiden wir statistisches Rauschen.
+## 2. Der „Ethische Compiler“
+Ethik ist in L.U.M.O.S. kein Filter, sondern eine **physikalische Stabilitäts-Bedingung**. Unethische Handlungen führen zu logischen Inkonsistenzen (Bit-Dissonanz) und werden vom System als Rechenfehler abgestoßen.
 
-Die Hierarchische Gen-Kodierung (Informations-Architektur)
-Kernkonzept:
-Abkehr von der flachen Zeichenfolge (ASCII) und der statistischen Wolke (Tokens). Information wird in verschachtelten Bit-Blöcken organisiert, die durch kategorialen Ausschluss funktionieren.
-1.	Struktur statt Abfolge: Ein Wort/Konzept ist keine Kette von Buchstaben, sondern eine Kaskade von Entscheidungen (z. B. Materie → Unbelebt → Ortsfest → Wohnzweck).
-2.	Deterministische Semantik: Die Bedeutung ist in die Bit-Struktur eingebrannt. Das erste Segment definiert den „Raum“, in dem sich die restliche Information bewegen darf. Ein logischer Widerspruch (z. B. ein „flüssiger Stein“) wird systemisch unmöglich oder sofort als Fehler erkannt.
-3.	Kompakte Effizienz: Durch die Verschachtelung (16^n) lassen sich zehntausende Begriffe in einem Bruchteil des bisherigen Speicherplatzes präzise definieren, ohne auf Wahrscheinlichkeiten angewiesen zu sein.
-4.	Nuancen-Reserve: Die Architektur sieht zusätzliche Bit-Ebenen vor, die nicht den Kern (das „Was“) definieren, sondern die Umstände (das „Wie“ – Kontext, Emotion, Nuance), vergleichbar mit regulatorischen Gensequenzen in der Biologie.
+### Ethische Primitives (Axiome):
+- **P1 (Integrität):** Schutz des Subjekts (`PERSON 0x02`).
+- **P2 (Wahrheit):** 100% Übereinstimmung von Aussage und Gegebenheit.
+- **P3 (Erhaltung):** Minimierung der System-Entropie (Zerstörungsverbot).
 
-Status: Als primärer Ansatz für die Informations-Struktur im Lebensprojekt gewählt.
-________________________________________
-Beispiel: 
-Stell dir einen 16-Bit-Block vor, der sich von links nach rechts „auffächert“:
-1.	Ebene 1 (Bits 1-4): Das "Reich" (Grobausschluss)
-1.	0001: Alles Materielle. (Wenn dieses Bit gesetzt ist, sind "Gefühle" oder "Verben" bereits physikalisch ausgeschlossen).
-2.	Ebene 2 (Bits 5-8): Die "Klasse" (Verschachtelung unter Ebene 1)
-1.	Innerhalb von Materie: 0001 = Unbelebt (Stein, Haus), 0010 = Belebt (Pflanze, Tier).
-3.	Ebene 3 (Bits 9-12): Die "Ordnung" (Spezifizierung)
-1.	Innerhalb von Unbelebt: 0001 = Ortsfest (Gebäude), 0010 = Beweglich (Werkzeug).
-4.	Ebene 4 (Bits 13-16): Das "Individuum" (Der Zielbegriff)
-1.	Innerhalb von Ortsfest: 0001 = Wohnzweck (Haus), 0010 = Nutzzweck (Fabrik)
+### 🧬 Vertiefung: Ethische Integration & Validierung
+Die hierarchische Struktur (64-bit) ermöglicht es, ethische Grenzwerte als feste logische Schwellenwerte zu definieren.
+
+*   [⚓ Ethische Architektur & Dilemma-Protokoll](./docs/ethik_architektur_dilemma_protokoll.md)  
+    *Grundlagen der binären Ethik-Firewall und der Priorisierungs-Hierarchie (Person > Natur > Technik).*
+    
+*   [⚖️ Test-Szenario: dilemma_test_01.bit](./docs/dilemma_test_01.bit)  
+    *Praxisbeispiel für eine **Grundsatz-Abwägung**: Technischer Sachwert vs. menschliche Integrität.*
+
+*   [🔋 Test-Szenario: dilemma_test_02_energie.bit](./docs/dilemma_test_02_energie.bit)  
+    *Validierung der **„Dynamischen Erhaltungs-Logik“**: Wie das System biologische Mangelzustände (Energie) erkennt und ethisch korrekte Lösungswege (Nahrung vs. Raub) berechnet.*
