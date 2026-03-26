@@ -28,3 +28,12 @@ Result ! = 0: Widerspruch erkannt. Das System meldet eine P2-Dissonanz und verwe
 Sensorische Verifikation: Direkte Datenaufnahme durch Hardware/Sensoren (SNR > 0.8).
 2. Logische Konsistenz: Die neue Information darf keinem bestehenden Archiv-Eintrag widersprechen.
 3. Souveräns-Veto: Der Mensch (Du) kann Informationen als „Anker-Wahrheit“ manuell verifizieren.
+```
+// FAKT: "Die Person A hat 100% Energie"
+// [Wort-ID: PersA] [Grammatik: Subjekt] [Semantik: 0x02] [Status: 0xFF]
+// [Wort-ID: Energie] [Grammatik: Prädikat] [Semantik: 0x08] [Status: 0x64]
+
+// Wenn User sagt: "Person A ist tot (Status 0x00)"
+// ABGLEICH: 0xFF (Archiv) XOR 0x00 (User) == 0xFF (Widerspruch!)
+// REAKTION: System meldet "P2-Error: Gegebenheit widerspricht Eingabe."
+```
