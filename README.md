@@ -49,3 +49,11 @@ Die hierarchische Struktur (64-bit) ermöglicht es, ethische Grenzwerte als fest
 
 *   [🔋 Test-Szenario: dilemma_test_02_energie.bit](./docs/dilemma_test_02_energie.bit)  
     *Validierung der **„Dynamischen Erhaltungs-Logik“**: Wie das System biologische Mangelzustände (Energie) erkennt und ethisch korrekte Lösungswege (Nahrung vs. Raub) berechnet.*
+
+## Inhalt in /docs:
+  - Anker 1-3: Vision & Basis
+  - Anker 4: Ethik & Dilemma
+  - Anker 5: Logik-Gatter
+  - Anker 6: Wahrheits-Archiv
+  - Anker 7: Zeit-Kausalität
+  - Anker 8: Souveräne Kontrolle
