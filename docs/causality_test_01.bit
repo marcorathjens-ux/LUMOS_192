@@ -1,0 +1,10 @@
+// T1: Person ist gesund (Status 0xFF)
+// [ID_Pers] [Grammatik: Subjekt] [Semantik: 0x02] [Status: 0xFF]
+
+// T2: Einwirkung von Schaden (0x05)
+// [ID_Schaden] [Grammatik: Prädikat] [Semantik: 0x05] [Status: 0x32]
+
+// T3: Neuer Status-Check
+// [ID_Pers] [Grammatik: Subjekt] [Semantik: 0x02] [Status: 0xCD] (Reduziert)
+
+// VALIDIERUNG: Übergang 0xFF -> 0xCD ist physikalisch kohärent. (Zulässig)
