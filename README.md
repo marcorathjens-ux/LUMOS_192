@@ -41,13 +41,13 @@ Ethik ist in L.U.M.O.S. kein Filter, sondern eine **physikalische Stabilitäts-B
 ### 🧬 Vertiefung: Ethische Integration & Validierung
 Die hierarchische Struktur (64-bit) ermöglicht es, ethische Grenzwerte als feste logische Schwellenwerte zu definieren.
 
-*   [⚓ Ethische Architektur & Dilemma-Protokoll](./docs/ethik_architektur_dilemma_protokoll.md)  
+*   [⚓ Ethische Architektur & Dilemma-Protokoll](./docs/Anker_4/ethik_architektur_dilemma_protokoll.md)  
     *Grundlagen der binären Ethik-Firewall und der Priorisierungs-Hierarchie (Person > Natur > Technik).*
     
-*   [⚖️ Test-Szenario: dilemma_test_01.bit](./docs/dilemma_test_01/dilemma_test_01.bit)  
+*   [⚖️ Test-Szenario: dilemma_test_01.bit](./docs/Anker_4/dilemma_test_01/dilemma_test_01.bit)  
     *Praxisbeispiel für eine **Grundsatz-Abwägung**: Technischer Sachwert vs. menschliche Integrität.*
 
-*   [🔋 Test-Szenario: dilemma_test_02_energie.bit](./docs/dilemma_test_02_energie/dilemma_test_02_energie.bit)  
+*   [🔋 Test-Szenario: dilemma_test_02_energie.bit](./docs/Anker_4/dilemma_test_02_energie/dilemma_test_02_energie.bit)  
     *Validierung der **„Dynamischen Erhaltungs-Logik“**: Wie das System biologische Mangelzustände (Energie) erkennt und ethisch korrekte Lösungswege (Nahrung vs. Raub) berechnet.*
 
 ## Inhalt in /docs:
