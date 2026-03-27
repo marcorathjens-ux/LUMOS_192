@@ -54,6 +54,6 @@ Die hierarchische Struktur (64-bit) ermöglicht es, ethische Grenzwerte als fest
   - Anker 1-3: Vision & Basis
   - [Anker 4: Ethik & Dilemma](./docs/Anker_4/)
   - [Anker 5: Logik-Gatter](./docs/Anker_5/logik_gatter_v1.md)
-  - [Anker 6: Wahrheits-Archiv](./docs/Anker_6/wahrheits_archiv_p2.md)
-  - [Anker 7: Zeit-Kausalität](./docs/Anker_7/kausalitäts_logik.md)
-  - [Anker 8: Souveräne Kontrolle](./docs/Anker_8/system_kontrolle.md)
+  - [Anker 6: Wahrheits-Archiv](./docs/Anker_6/)
+  - [Anker 7: Zeit-Kausalität](./docs/Anker_7/)
+  - [Anker 8: Souveräne Kontrolle](./docs/Anker_8/)
