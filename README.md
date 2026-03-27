@@ -41,7 +41,7 @@ Ethik ist in L.U.M.O.S. kein Filter, sondern eine **physikalische Stabilitäts-B
 ### 🧬 Vertiefung: Ethische Integration & Validierung
 Die hierarchische Struktur (64-bit) ermöglicht es, ethische Grenzwerte als feste logische Schwellenwerte zu definieren.
 
-*   [⚓ Ethische Architektur & Dilemma-Protokoll](.docs/Anker_4/ethik_architektur_und_Dilemma_Protokoll.md)  
+*   [⚓ Ethische Architektur & Dilemma-Protokoll](./docs/Anker_4/ethik_architektur_und_Dilemma_Protokoll.md)  
     *Grundlagen der binären Ethik-Firewall und der Priorisierungs-Hierarchie (Person > Natur > Technik).*
     
 *   [⚖️ Test-Szenario: dilemma_test_01.bit](./docs/Anker_4/dilemma_test_01/dilemma_test_01.bit)  
